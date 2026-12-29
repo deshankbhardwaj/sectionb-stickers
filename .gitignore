@@ -1,0 +1,7 @@
+# Only the cut-outs and their list. Everything else stays on the computer.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/list.json
+!/b[0-9][0-9].webp
